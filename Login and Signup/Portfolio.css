@@ -1,0 +1,254 @@
+body {
+    background-color: #f5f5f5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Card Styling */
+.card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Profile Section */
+.profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.name {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+.role {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.location {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-link {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #000;
+}
+
+.university-logo {
+    text-align: center;
+}
+
+.university-logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.university-name {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.section-title i {
+    margin-right: 8px;
+}
+
+/* Experience Section */
+.experience-item {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.experience-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.job-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.company {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 0;
+}
+
+.date {
+    font-size: 14px;
+    color: #666;
+    white-space: nowrap;
+}
+
+/* Hobbies Section */
+.hobby-item {
+    margin-bottom: 20px;
+}
+
+.hobby-item:last-child {
+    margin-bottom: 0;
+}
+
+.hobby-item h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.hobby-item p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Certifications */
+.cert-item {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cert-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.cert-item h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.cert-source {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Tech Stack Section */
+.stack-category {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.stack-category:first-of-type {
+    margin-top: 0;
+}
+
+.skills-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.skill-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #333;
+    transition: all 0.2s;
+}
+
+.skill-badge:hover {
+    background-color: #e8e8e8;
+    border-color: #d0d0d0;
+}
+
+/* Projects Section */
+.project-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #fafafa;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+}
+
+.project-item:last-child {
+    margin-bottom: 0;
+}
+
+.project-item h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.project-item p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* View All Link */
+.view-all {
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.view-all:hover {
+    color: #000;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .card {
+        padding: 20px;
+    }
+    
+    .profile-img {
+        width: 70px;
+        height: 70px;
+    }
+}
